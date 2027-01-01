@@ -1,0 +1,94 @@
+<!doctype html>
+<html lang="en" dir="ltr">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="theme-color" content="#ffffff">
+<title>Yeganeh Ghatee — A story still unfolding</title>
+<meta name="description" content="An illustrated journey through Yeganeh Ghatee's career, campaigns and collaborations.">
+<link rel="stylesheet" href="style.css">
+<script defer src="app.js"></script>
+</head>
+<body>
+<header class="header">
+  <a class="brand" href="#journey"><span class="brand-mark" aria-hidden="true">✳</span><span data-copy="name">Yeganeh Ghatee</span></a>
+  <nav aria-label="Main navigation">
+    <a href="#journey" data-copy="navJourney">Journey</a>
+    <a href="#work" data-copy="navWork">Work</a>
+    <a href="#contact" data-copy="navContact">Contact</a>
+    <a class="resume-link" href="assets/Yeganeh_Ghatee_Campaign_Management.pdf" target="_blank" rel="noopener" aria-label="View Resume (PDF, opens in a new tab)">View Resume</a>
+  </nav>
+</header>
+<main>
+<section class="intro" id="journey">
+  <div class="intro-title">
+    <p class="eyebrow" data-copy="role">Campaign &amp; Event Manager</p>
+    <h1 data-copy="headline">Every detour<br>shaped my story.</h1>
+    <div class="underline" aria-hidden="true"></div>
+  </div>
+  <div class="intro-side">
+    <p data-copy="intro">A journey through ideas, unexpected turns, and the work that brought them together.</p>
+    <a href="#work" class="text-link" data-copy="directWork">See my campaigns</a>
+  </div>
+</section>
+<section class="journey" aria-label="Interactive career journey">
+  <div class="journey-top">
+    <h2 data-copy="journeyTitle">The Journey</h2>
+    <div class="controls">
+      <button id="prev" class="small-control" aria-label="Previous chapter" title="Previous chapter">‹</button>
+      <button id="play" class="play-control" aria-label="Pause"><span id="playIcon">Ⅱ</span><span id="playText">Pause</span></button>
+      <button id="next" class="small-control" aria-label="Next chapter" title="Next chapter">›</button>
+      <button id="replay" class="small-control replay" aria-label="Replay" title="Replay">↻</button>
+    </div>
+  </div>
+  <div class="track-scroll" id="trackScroll">
+    <div id="track" class="track">
+      <canvas id="route" aria-hidden="true"></canvas>
+      <div id="avatar" aria-hidden="true" class="avatar"></div>
+      <div id="trophy" class="trophy" aria-hidden="true"></div><div id="particles" class="particles" aria-hidden="true"></div>
+      <div id="stations" class="stations"></div>
+    </div>
+  </div>
+  <div class="chapter-wrap">
+    <div class="chapter" id="chapter" aria-live="polite"></div>
+    <div class="chapter-hint"><span class="small-dot"></span><span data-copy="hint">Hover, tap, or select a stop to explore.</span></div>
+  </div>
+</section>
+<section class="work" id="work">
+  <div class="section-heading">
+    <div><p class="eyebrow" data-copy="workEyebrow">Selected work</p><h2 data-copy="workTitle">Ideas into action.</h2></div>
+    <p data-copy="workIntro">A closer look at campaigns, collaborations, and measurable outcomes.</p>
+  </div>
+  <div class="metrics">
+    <article class="sketch metric-event">
+      <div class="metric-content"><strong class="hand-number" data-copy="eventValue">900</strong><p data-copy="eventLabel">people in one room</p>
+        <div class="event-rates"><div><strong data-copy="attendanceRate">82%</strong><span data-copy="attendanceLabel">Attendance rate</span></div><div><strong data-copy="leadRate">~22%</strong><span data-copy="leadLabel">Lead conversion</span></div></div>
+      </div>
+    </article>
+    <article class="sketch metric-partner">
+      <div class="metric-content"><canvas data-draw="hands" aria-hidden="true"></canvas><div class="receipt"><span data-copy="upTo">up to</span><strong class="hand-number" data-copy="partnerValue">60%</strong><span data-copy="partnerLabel">event costs covered</span></div></div>
+    </article>
+    <article class="sketch metric-bars">
+      <div class="metric-content"><strong class="hand-number growth-number" data-copy="growthValue">5×</strong><p class="bar-title" data-copy="barTitle">Campaign landing page visits</p><div class="growth-chart" aria-hidden="true"><img src="assets/impact-bar-purple.png" alt=""><img src="assets/impact-bar-orange.png" alt=""></div><div class="growth-labels"><span data-copy="growthBefore">Before</span><span data-copy="growthAfter">After</span></div></div>
+    </article>
+  </div>
+  <div class="work-list" id="workList"></div>
+</section>
+<footer id="contact" class="contact">
+  <div class="end-copy"><span class="little-question" aria-hidden="true">?</span><h2 data-copy="endLine">The next chapter is yet to be written.</h2></div>
+  <div class="contact-links">
+    <a href="https://www.linkedin.com/in/yeganeh-ghatei" target="_blank" rel="noopener">LinkedIn</a>
+    <a href="mailto:yeganeh.ghatee@gmail.com" data-copy="email">Email</a>
+  </div>
+</footer>
+</main>
+<dialog id="caseDialog" aria-labelledby="caseTitle">
+  <div class="dialog-inner">
+    <button id="closeCase" class="dialog-close" aria-label="Close">×</button>
+    <p class="eyebrow" data-copy="caseStudy">Case study</p>
+    <h2 id="caseTitle"></h2>
+    <p class="case-lead" id="caseLead"></p>
+    <div id="caseDetails"></div>
+  </div>
+</dialog>
+</body>
+</html>
